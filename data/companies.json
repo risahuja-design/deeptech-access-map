@@ -1,0 +1,1737 @@
+[
+ {
+  "name": "AGNIT Semiconductors",
+  "sector": "Chips (GaN RF)",
+  "product": "Gallium nitride wafers, RF devices and power amplifiers for radar, jammers and radio links",
+  "city": "Bengaluru",
+  "stage": "pilot",
+  "total_funding": "$7.47 million",
+  "lead_investors": [
+   "Shastra VC (2026 seed extension)"
+  ],
+  "buyer": "Defence system makers, which buy only after their own systems win armed-forces orders; later telecom",
+  "gates": [
+   {
+    "gate": "permission",
+    "status": "unknown",
+    "detail": "No licence or export authorisation reported. Company says it exports pilot wafers; whether that needs authorisation was not established.",
+    "url": "https://www.communicationstoday.co.in/agnit-semiconductors-eyes-fundraise-plans-gan-chip-fab-under-semicon-2-0/",
+    "source_date": "2026-07-24",
+    "read": true
+   },
+   {
+    "gate": "proof",
+    "status": "pending",
+    "detail": "Customers must first prove their systems to the armed forces. Field trials encouraging on 'a couple of use cases'; no qualification reported.",
+    "url": "https://www.businesstoday.in/technology/story/agnit-says-multiple-defence-chip-pilots-could-enter-volume-production-over-the-next-year-539173-2026-06-25",
+    "source_date": "2026-06-25",
+    "read": true
+   },
+   {
+    "gate": "buyer",
+    "status": "pending",
+    "detail": "Several defence pilots, no named production order. A December 2023 iDEX development contract is not a volume purchase.",
+    "url": "https://www.businesstoday.in/technology/story/agnit-says-multiple-defence-chip-pilots-could-enter-volume-production-over-the-next-year-539173-2026-06-25",
+    "source_date": "2026-06-25",
+    "read": true
+   },
+   {
+    "gate": "ownership",
+    "status": "unknown",
+    "detail": "No shareholding split found. New Semicon 2.0 design support requires ownership and control by Indian citizens or OCIs; company's position not verified.",
+    "url": "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/",
+    "source_date": "2026-12-19",
+    "read": true
+   }
+  ],
+  "next_event": "July 2027: first commercial shipments expected (Evertiq, 17 Mar 2026; company guidance)",
+  "sources": [
+   {
+    "url": "https://www.businesstoday.in/technology/story/agnit-says-multiple-defence-chip-pilots-could-enter-volume-production-over-the-next-year-539173-2026-06-25",
+    "title": "AGNIT says multiple defence chip pilots could enter volume production over the next year",
+    "date": "2026-06-25",
+    "read": true
+   },
+   {
+    "url": "https://evertiq.com/news/2026-03-17-indian-startup-agnit-semiconductors-raises-26-million",
+    "title": "Indian startup AGNIT Semiconductors raises $2.6 million",
+    "date": "2026-03-17",
+    "read": true
+   },
+   {
+    "url": "https://www.communicationstoday.co.in/agnit-semiconductors-eyes-fundraise-plans-gan-chip-fab-under-semicon-2-0/",
+    "title": "AGNIT Semiconductors eyes fundraise, plans GaN chip fab under Semicon 2.0",
+    "date": "2026-07-24",
+    "read": true
+   },
+   {
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1981593",
+    "title": "Ministry of Defence: 300th iDEX contract, signed with Agnit Semiconductors",
+    "date": "2023-12-01",
+    "read": false
+   },
+   {
+    "url": "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/",
+    "title": "Semicon 2.0: MeitY Issues Guidelines For Chip Design Incentives",
+    "date": "2026-12-19",
+    "read": true
+   }
+  ],
+  "checked_on": "2026-12-22"
+ },
+ {
+  "name": "Mindgrove Technologies",
+  "sector": "Chips (RISC-V SoC)",
+  "product": "S2401 Secure IoT microcontroller; V2600 Vision SoC for cameras, still in prototyping",
+  "city": "Chennai",
+  "stage": "pilot",
+  "total_funding": "$10.3 million",
+  "lead_investors": [
+   "Peak XV Partners",
+   "Rocketship.vc",
+   "Speciale Invest"
+  ],
+  "buyer": "Electronics and camera makers. Named customers: Atomics (Secure IoT) and Prama India (Vision SoC); no order values disclosed",
+  "gates": [
+   {
+    "gate": "permission",
+    "status": "unknown",
+    "detail": "No product licence requirement identified for the chip itself, and none reported.",
+    "url": "",
+    "source_date": "",
+    "read": false
+   },
+   {
+    "gate": "proof",
+    "status": "pending",
+    "detail": "V2600 is in validation/prototyping. No certification reported for either chip; the company discusses STQC but does not claim it.",
+    "url": "https://www.dqindia.com/esdm/a-chip-is-not-a-finished-product-you-can-audit-by-running-it-mindgrove-technologies-11799632",
+    "source_date": "2026-05-05",
+    "read": true
+   },
+   {
+    "gate": "buyer",
+    "status": "pending",
+    "detail": "CEO: 'zero chips' sold in volume. Two customers named, without order volume, value or commitment.",
+    "url": "https://inc42.com/buzz/mindgrove-targets-commercial-chip-shipments-by-march-2027/",
+    "source_date": "2026-12-09",
+    "read": true
+   },
+   {
+    "gate": "ownership",
+    "status": "unknown",
+    "detail": "Receives Design Linked Incentive reimbursements, but current shareholding against ownership rules was not found.",
+    "url": "https://inc42.com/buzz/mindgrove-targets-commercial-chip-shipments-by-march-2027/",
+    "source_date": "2026-12-09",
+    "read": true
+   }
+  ],
+  "next_event": "January-March 2027: first commercial volume shipments of S2401, may slip into April 2027",
+  "sources": [
+   {
+    "url": "https://inc42.com/buzz/mindgrove-targets-commercial-chip-shipments-by-march-2027/",
+    "title": "Mindgrove Targets Commercial Chip Shipments By March 2027",
+    "date": "2026-12-09",
+    "read": true
+   },
+   {
+    "url": "https://circuitdigest.com/news/mindgrove-expects-volume-shipments-of-its-india-designed-risc-v-secure-iot-chip-by-march-2027",
+    "title": "Mindgrove Expects Volume Shipments of Its RISC-V Secure IoT Chip by March 2027",
+    "date": "2026-12-10",
+    "read": true
+   },
+   {
+    "url": "https://www.dqindia.com/esdm/a-chip-is-not-a-finished-product-you-can-audit-by-running-it-mindgrove-technologies-11799632",
+    "title": "A chip is not a finished product you can audit by running it: Mindgrove",
+    "date": "2026-05-05",
+    "read": true
+   },
+   {
+    "url": "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/",
+    "title": "Semicon 2.0: MeitY Issues Guidelines For Chip Design Incentives",
+    "date": "2026-12-19",
+    "read": true
+   }
+  ],
+  "checked_on": "2026-12-22"
+ },
+ {
+  "name": "InCore Semiconductors",
+  "sector": "Chips (RISC-V IP)",
+  "product": "RISC-V processor core IP and an SoC Generator platform that automates chip design",
+  "city": "Chennai",
+  "stage": "unknown",
+  "total_funding": "$3 million seed (2023) plus an undisclosed Series A (December 2026); total not disclosed",
+  "lead_investors": [
+   "ENRISSION India Capital (Series A; lead role per secondary report)",
+   "Peak XV Partners / Sequoia Capital India (seed lead)"
+  ],
+  "buyer": "Fabless chip companies and device makers that license its IP; none named",
+  "gates": [
+   {
+    "gate": "permission",
+    "status": "unknown",
+    "detail": "No licence requirement identified or reported for selling processor IP.",
+    "url": "",
+    "source_date": "",
+    "read": false
+   },
+   {
+    "gate": "proof",
+    "status": "pending",
+    "detail": "Company says its 40nm test chip passed bring-up. Customers' chips using its cores were still in production rollout in June 2025.",
+    "url": "https://incoresemi.com/news/incore-unveils-soc-generator-platform-from-idea-tofpga-validation-in-minutes-demonstrates-silicon-proofof-auto-generated-soc/",
+    "source_date": "2025-06-14",
+    "read": true
+   },
+   {
+    "gate": "buyer",
+    "status": "pending",
+    "detail": "Company says customers are in production rollout with its IP. None named; no contract values. Position since June 2025 not found.",
+    "url": "https://incoresemi.com/news/incore-unveils-soc-generator-platform-from-idea-tofpga-validation-in-minutes-demonstrates-silicon-proofof-auto-generated-soc/",
+    "source_date": "2025-06-14",
+    "read": true
+   },
+   {
+    "gate": "ownership",
+    "status": "unknown",
+    "detail": "No shareholding split found. New Semicon 2.0 design support requires ownership and control by Indian citizens or OCIs; company's position not verified.",
+    "url": "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/",
+    "source_date": "2026-12-19",
+    "read": true
+   }
+  ],
+  "next_event": "not found",
+  "sources": [
+   {
+    "url": "https://incoresemi.com/news/incore-unveils-soc-generator-platform-from-idea-tofpga-validation-in-minutes-demonstrates-silicon-proofof-auto-generated-soc/",
+    "title": "InCore unveils SoC Generator platform (company release)",
+    "date": "2025-06-14",
+    "read": true
+   },
+   {
+    "url": "https://entrackr.com/snippets/incore-semiconductors-raises-series-a-round-from-enrission-india-capital-peak-xv-12917399",
+    "title": "InCore Semiconductors raises Series A from ENRISSION India Capital, Peak XV",
+    "date": "2026-12-17",
+    "read": true
+   },
+   {
+    "url": "https://cxotoday.com/media-coverage/enrission-india-capital-backs-incore-semiconductors-in-series-a-funding-round/",
+    "title": "ENRISSION India Capital Backs InCore in Series A",
+    "date": "2026-12-17",
+    "read": true
+   },
+   {
+    "url": "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/",
+    "title": "Semicon 2.0: MeitY Issues Guidelines For Chip Design Incentives",
+    "date": "2026-12-19",
+    "read": true
+   }
+  ],
+  "checked_on": "2026-12-22"
+ },
+ {
+  "name": "BigEndian Semiconductors",
+  "sector": "Chips (surveillance SoC)",
+  "product": "Secure vision system-on-chip for surveillance cameras",
+  "city": "Bengaluru",
+  "stage": "unknown",
+  "total_funding": "About $9 million (sum of $3 million seed, 2024, and $6 million pre-Series A, 2026)",
+  "lead_investors": [
+   "IAN Alpha Fund",
+   "Vertex Ventures SEA & India"
+  ],
+  "buyer": "Camera design and manufacturing companies (ODMs/OEMs); none named as confirmed customers",
+  "gates": [
+   {
+    "gate": "permission",
+    "status": "unknown",
+    "detail": "No launch licence reported. Camera security certification (STQC) is recorded under proof.",
+    "url": "",
+    "source_date": "",
+    "read": false
+   },
+   {
+    "gate": "proof",
+    "status": "pending",
+    "detail": "First chip taped out. In May 2026 it had yet to seek regulatory approvals for testing; surveillance equipment must meet STQC rules.",
+    "url": "https://inc42.com/buzz/bigendian-raises-6-mn-to-commercialise-first-soc/",
+    "source_date": "2026-05-06",
+    "read": true
+   },
+   {
+    "gate": "buyer",
+    "status": "unknown",
+    "detail": "Investor release cites 'OEM partnerships'; no named customer, pilot or order found.",
+    "url": "https://vertexventures.sg/news/bigendian-semiconductors-raises-6m-to-strengthen-india-s-fabless-semiconductor-ecosystem",
+    "source_date": "2026-05-06",
+    "read": true
+   },
+   {
+    "gate": "ownership",
+    "status": "unknown",
+    "detail": "No shareholding split found. New Semicon 2.0 design support requires ownership and control by Indian citizens or OCIs; company's position not verified.",
+    "url": "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/",
+    "source_date": "2026-12-19",
+    "read": true
+   }
+  ],
+  "next_event": "October 2026-March 2027 (Q3 or Q4 of FY27): commercial availability expected, per May 2026 guidance; no later update found",
+  "sources": [
+   {
+    "url": "https://inc42.com/buzz/bigendian-raises-6-mn-to-commercialise-first-soc/",
+    "title": "BigEndian Raises $6 Mn To Commercialise First SoC",
+    "date": "2026-05-06",
+    "read": true
+   },
+   {
+    "url": "https://vertexventures.sg/news/bigendian-semiconductors-raises-6m-to-strengthen-india-s-fabless-semiconductor-ecosystem",
+    "title": "BigEndian Semiconductors Raises $6M (investor release)",
+    "date": "2026-05-06",
+    "read": true
+   },
+   {
+    "url": "https://inc42.com/startups/can-bigendian-challenge-chinas-supremacy-in-cctvs-with-india-made-chipsets/",
+    "title": "Can BigEndian Challenge China's Supremacy In CCTVs?",
+    "date": "2024-10-28",
+    "read": true
+   },
+   {
+    "url": "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/",
+    "title": "Semicon 2.0: MeitY Issues Guidelines For Chip Design Incentives",
+    "date": "2026-12-19",
+    "read": true
+   }
+  ],
+  "checked_on": "2026-12-22"
+ },
+ {
+  "name": "Netrasemi",
+  "sector": "Chips (edge AI SoC)",
+  "product": "A2000, a 12nm edge-AI system-on-chip for cameras, drones, robotics and industrial automation",
+  "city": "Thiruvananthapuram",
+  "stage": "pilot",
+  "total_funding": "Rs 125 crore (about $15 million, per EE Times)",
+  "lead_investors": [
+   "Zoho Corporation",
+   "Unicorn India Ventures"
+  ],
+  "buyer": "Device makers (OEMs) in surveillance and industrial automation; none named",
+  "gates": [
+   {
+    "gate": "permission",
+    "status": "unknown",
+    "detail": "No launch licence requirement identified or reported.",
+    "url": "",
+    "source_date": "",
+    "read": false
+   },
+   {
+    "gate": "proof",
+    "status": "pending",
+    "detail": "Silicon bring-up done; OEM sample evaluations under way in May 2026. No certification reported.",
+    "url": "https://www.aviation-defence-universe.com/netrasemi-launches-its-flagship-edge-ai-system-on-chip-a2000/",
+    "source_date": "2026-05-28",
+    "read": true
+   },
+   {
+    "gate": "buyer",
+    "status": "pending",
+    "detail": "Several unnamed OEMs evaluating early samples; no order or order value disclosed.",
+    "url": "https://www.indiandefensenews.in/2026/05/netrasemi-to-begin-mass-production-of.html",
+    "source_date": "2026-05-29",
+    "read": true
+   },
+   {
+    "gate": "ownership",
+    "status": "unknown",
+    "detail": "Selected for Rs 15 crore of Design Linked Incentive support in 2023; current shareholding against ownership rules not found.",
+    "url": "https://www.aviation-defence-universe.com/netrasemi-launches-its-flagship-edge-ai-system-on-chip-a2000/",
+    "source_date": "2026-05-28",
+    "read": true
+   }
+  ],
+  "next_event": "2027: volume production at TSMC (company release, 28 May 2026); another report the next day said later in 2026",
+  "sources": [
+   {
+    "url": "https://www.aviation-defence-universe.com/netrasemi-launches-its-flagship-edge-ai-system-on-chip-a2000/",
+    "title": "Netrasemi launches its flagship Edge AI System-on-chip A2000",
+    "date": "2026-05-28",
+    "read": true
+   },
+   {
+    "url": "https://www.indiandefensenews.in/2026/05/netrasemi-to-begin-mass-production-of.html",
+    "title": "Netrasemi To Begin Mass Production of A2000 AI Chip In 2026",
+    "date": "2026-05-29",
+    "read": true
+   },
+   {
+    "url": "https://evertiq.com/news/2025-07-25-indian-semiconductor-startup-netrasemi-raises-12-million-in-series-a",
+    "title": "Netrasemi raises $12 million in Series A",
+    "date": "2025-07-25",
+    "read": true
+   },
+   {
+    "url": "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/",
+    "title": "Semicon 2.0: MeitY Issues Guidelines For Chip Design Incentives",
+    "date": "2026-12-19",
+    "read": true
+   }
+  ],
+  "checked_on": "2026-12-22"
+ },
+ {
+  "name": "Astra Microwave Products (listed benchmark)",
+  "sector": "Defence electronics",
+  "product": "Radar, electronic warfare, telemetry and space electronics, including antenna units for the Uttam fighter radar",
+  "city": "Hyderabad",
+  "stage": "repeat orders",
+  "total_funding": "not applicable (listed company)",
+  "lead_investors": [],
+  "buyer": "HAL, DRDO, BEL and other defence public-sector units, India Meteorological Department",
+  "gates": [
+   {
+    "gate": "permission",
+    "status": "unknown",
+    "detail": "Defence industrial licence not confirmed in the public pages checked; annual report not opened.",
+    "url": "",
+    "source_date": "",
+    "read": false
+   },
+   {
+    "gate": "proof",
+    "status": "pending",
+    "detail": "Uttam radar only: flight-trial phases passed, but full system certification reported pending in May 2026; accounts conflict. Other products not checked.",
+    "url": "https://www.indiandefensenews.in/2026/05/uttam-aesa-radar-advances-towards.html",
+    "source_date": "2026-05",
+    "read": true
+   },
+   {
+    "gate": "buyer",
+    "status": "cleared",
+    "detail": "HAL order worth Rs 2,205.23 crore for 122 Uttam antenna units and 121 interface frames, executed over five years.",
+    "url": "https://www.businesstoday.in/amp/markets/stocks/story/astra-microwave-shares-in-focus-on-order-win-from-hal-check-details-546423-2026-07-31",
+    "source_date": "2026-07-31",
+    "read": true
+   },
+   {
+    "gate": "ownership",
+    "status": "unknown",
+    "detail": "Promoters 6.45%, foreign institutions 10.03%. Looks below the 49% cap for IDDM purchases, but total foreign holding not confirmed.",
+    "url": "https://upstox.com/stocks/astra-microwave-ltd-shareholding/",
+    "source_date": "2026-12-22",
+    "read": true
+   }
+  ],
+  "next_event": "By March 2027: first two Uttam antenna units due to HAL (idrw.org, 17 Nov 2026)",
+  "sources": [
+   {
+    "url": "https://www.businesstoday.in/amp/markets/stocks/story/astra-microwave-shares-in-focus-on-order-win-from-hal-check-details-546423-2026-07-31",
+    "title": "Astra Microwave shares in focus on order win from HAL",
+    "date": "2026-07-31",
+    "read": true
+   },
+   {
+    "url": "https://www.indiandefensenews.in/2026/05/uttam-aesa-radar-advances-towards.html",
+    "title": "Uttam AESA Radar Advances Towards Serial Production",
+    "date": "2026-05",
+    "read": true
+   },
+   {
+    "url": "https://upstox.com/stocks/astra-microwave-ltd-shareholding/",
+    "title": "Astra Microwave Shareholding Pattern",
+    "date": "2026-12-22",
+    "read": true
+   },
+   {
+    "url": "https://idrw.org/astra-microwave-uttam-aesa-radar-delivery-march-2028/",
+    "title": "Astra Microwave Uttam AESA radar delivery",
+    "date": "2026-11-17",
+    "read": true
+   },
+   {
+    "url": "https://www.angelone.in/news/stocks/astra-microwave-share-price-gains-over-2-after-q2-fy27-earnings-results-total-income-up-20-1-yoy",
+    "title": "Astra Microwave Q2 FY27 results",
+    "date": "2026-11-12",
+    "read": true
+   },
+   {
+    "url": "https://www.barandbench.com/law-firms/view-point/fdi-in-indias-defence-sector-looking-beyond-the-cap",
+    "title": "FDI in India's defence sector: Looking beyond the cap",
+    "date": "2026-08-13",
+    "read": true
+   }
+  ],
+  "checked_on": "2026-12-22"
+ },
+ {
+  "name": "Tonbo Imaging",
+  "sector": "Defence electronics (now listed)",
+  "product": "Thermal imaging weapon sights and electro-optic systems",
+  "city": "Bengaluru",
+  "stage": "repeat orders",
+  "total_funding": "not found (Series D of Rs 175 crore, April 2025; estimates of the total conflict)",
+  "lead_investors": [
+   "Florintree Advisors",
+   "Export-Import Bank of India"
+  ],
+  "buyer": "Ministry of Defence and Indian Army; Bharat Dynamics; overseas forces",
+  "gates": [
+   {
+    "gate": "permission",
+    "status": "unknown",
+    "detail": "Regulated industry needing licences and permits; sells abroad, but no specific industrial licence or export authorisation found.",
+    "url": "https://www.incredmoney.com/ipo/tonbo-imaging-india-ltd-ipo",
+    "source_date": "2026-10",
+    "read": true
+   },
+   {
+    "gate": "proof",
+    "status": "unknown",
+    "detail": "Reported completing an Army thermal-sight delivery in May 2026, but no trial, acceptance or certification record found.",
+    "url": "https://idrw.org/tonbo-imaging-completes-indian-army-thermal-sight-delivery-ahead-of-schedule/",
+    "source_date": "2026-05-19",
+    "read": true
+   },
+   {
+    "gate": "buyer",
+    "status": "cleared",
+    "detail": "Ministry of Defence supply order, about Rs 35.62 crore, for clip-on thermal sights; exchange filing dated 18 November 2026.",
+    "url": "https://www.businesstoday.in/markets/stocks/story/tonbo-imaging-shares-rise-4-on-defence-ministrys-order-568396-2026-11-19",
+    "source_date": "2026-11-19",
+    "read": true
+   },
+   {
+    "gate": "ownership",
+    "status": "unknown",
+    "detail": "Promoter group 14.56% after IPO; CEAQ Technologies Pte. Ltd. was a large seller. Remaining foreign holding not found.",
+    "url": "https://www.chittorgarh.com/ipo/tonbo-imaging-india-ipo-ipo/3215/",
+    "source_date": "2026-10",
+    "read": true
+   }
+  ],
+  "next_event": "About November 2027: 52-week delivery of the MoD order ends (estimate; contract effective date not published)",
+  "sources": [
+   {
+    "url": "https://www.businesstoday.in/markets/stocks/story/tonbo-imaging-shares-rise-4-on-defence-ministrys-order-568396-2026-11-19",
+    "title": "Tonbo Imaging shares rise 4% on Defence Ministry's order",
+    "date": "2026-11-19",
+    "read": true
+   },
+   {
+    "url": "https://www.chittorgarh.com/ipo/tonbo-imaging-india-ipo-ipo/3215/",
+    "title": "Tonbo Imaging India IPO Details",
+    "date": "2026-10",
+    "read": true
+   },
+   {
+    "url": "https://inc42.com/features/tonbo-imaging-ipo-gets-a-strong-start-but-does-growth-justify-its-valuation/",
+    "title": "Tonbo Imaging IPO Gets A Strong Start",
+    "date": "2026-10-16",
+    "read": true
+   },
+   {
+    "url": "https://idrw.org/tonbo-imaging-completes-indian-army-thermal-sight-delivery-ahead-of-schedule/",
+    "title": "Tonbo completes Indian Army thermal sight delivery",
+    "date": "2026-05-19",
+    "read": true
+   },
+   {
+    "url": "https://www.incredmoney.com/ipo/tonbo-imaging-india-ltd-ipo",
+    "title": "Tonbo Imaging India IPO (risk-factor summary)",
+    "date": "2026-10",
+    "read": true
+   },
+   {
+    "url": "https://inc42.com/buzz/defence-tech-startup-tonbo-imaging-bags-inr-175-cr",
+    "title": "Defence Tech Startup Tonbo Imaging Bags INR 175 Cr",
+    "date": "2025-04-03",
+    "read": true
+   },
+   {
+    "url": "https://www.barandbench.com/law-firms/view-point/fdi-in-indias-defence-sector-looking-beyond-the-cap",
+    "title": "FDI in India's defence sector: Looking beyond the cap",
+    "date": "2026-08-13",
+    "read": true
+   }
+  ],
+  "checked_on": "2026-12-22"
+ },
+ {
+  "name": "Big Bang Boom Solutions",
+  "sector": "Defence electronics (counter-drone)",
+  "product": "Vajra Sentinel counter-drone system: passive radio-frequency detection and jamming",
+  "city": "Chennai",
+  "stage": "first orders",
+  "total_funding": "About $31 million (Inc42 $31.22 million+; CB Insights $31.65 million; PitchBook $41.9 million; search summaries only)",
+  "lead_investors": [
+   "Mumbai Angels Network",
+   "Vyom Family Office"
+  ],
+  "buyer": "Indian Air Force and Indian Army, through the Ministry of Defence's iDEX route",
+  "gates": [
+   {
+    "gate": "permission",
+    "status": "unknown",
+    "detail": "Company says it has exported to friendly nations; no industrial licence or export authorisation found.",
+    "url": "https://www.outlookbusiness.com/spotlight/pr-wire/big-bang-boom-solutions-launches-the-vajra-sind-a-true-wideband-handheld-rf-jammer-for-counter-drone-defence",
+    "source_date": "2026-11-17",
+    "read": true
+   },
+   {
+    "gate": "proof",
+    "status": "unknown",
+    "detail": "Company press release claims user acceptance tests passed and DGAQA clearance; no independent or government confirmation found.",
+    "url": "https://cxotoday.com/press-release/defence-start-up-big-bang-boom-solutions-announces-successful-delivery-of-vajra-sentinel-system/",
+    "source_date": "2025-05-20",
+    "read": true
+   },
+   {
+    "gate": "buyer",
+    "status": "cleared",
+    "detail": "Order worth over Rs 200 crore from the Indian Air Force and Army under iDEX, reported March 2024. No later order found.",
+    "url": "https://www.outlookbusiness.com/companies/defence-ministry-signs-over-200-crore-deal-with-big-bang-boom-for-indigenous-anti-drone-technology",
+    "source_date": "2024-03-11",
+    "read": true
+   },
+   {
+    "gate": "ownership",
+    "status": "unknown",
+    "detail": "No shareholding split found.",
+    "url": "",
+    "source_date": "",
+    "read": false
+   }
+  ],
+  "next_event": "not found",
+  "sources": [
+   {
+    "url": "https://www.outlookbusiness.com/companies/defence-ministry-signs-over-200-crore-deal-with-big-bang-boom-for-indigenous-anti-drone-technology",
+    "title": "Defence Ministry Signs Over Rs 200 Crore Deal With Big Bang Boom",
+    "date": "2024-03-11",
+    "read": true
+   },
+   {
+    "url": "https://cxotoday.com/press-release/defence-start-up-big-bang-boom-solutions-announces-successful-delivery-of-vajra-sentinel-system/",
+    "title": "BBBS announces delivery of Vajra Sentinel (press release)",
+    "date": "2025-05-20",
+    "read": true
+   },
+   {
+    "url": "https://www.outlookbusiness.com/spotlight/pr-wire/big-bang-boom-solutions-launches-the-vajra-sind-a-true-wideband-handheld-rf-jammer-for-counter-drone-defence",
+    "title": "BBBS launches the Vajra Sind (press release)",
+    "date": "2026-11-17",
+    "read": true
+   },
+   {
+    "url": "https://inc42.com/buzz/big-bang-boom-pockets-30-mn-to-boost-its-anti-drone-tech-playbook",
+    "title": "Big Bang Boom Pockets $30 Mn",
+    "date": "2024-09-20",
+    "read": true
+   }
+  ],
+  "checked_on": "2026-12-22"
+ },
+ {
+  "name": "Pixxel",
+  "sector": "space",
+  "product": "Hyperspectral Earth-observation satellites, imagery and analytics",
+  "city": "Bengaluru",
+  "stage": "repeat orders",
+  "total_funding": "$195 million, including $100 million Series C, Sept 2026 (another outlet reports $192 million)",
+  "lead_investors": [
+   "Temasek",
+   "Seraphim"
+  ],
+  "buyer": "US government agencies (NRO, NASA) and commercial data users; Indian ministries through the planned national constellation",
+  "gates": [
+   {
+    "gate": "permission",
+    "status": "cleared",
+    "detail": "Named among startups holding IN-SPACe authorisations; six Fireflies operate. Exact scope unstated. Honeybee authorisation not found.",
+    "url": "https://telanganatoday.com/indias-space-sector-has-440-startups-18-receive-in-space-authorisations-govt",
+    "source_date": "2026-08-13",
+    "read": true
+   },
+   {
+    "gate": "proof",
+    "status": "cleared",
+    "detail": "Six Firefly satellites reported operating in orbit. Honeybee, the next generation, has not flown.",
+    "url": "https://thenextweb.com/news/pixxel-100m-series-c-temasek-seraphim",
+    "source_date": "2026-09-07",
+    "read": true
+   },
+   {
+    "gate": "buyer",
+    "status": "cleared",
+    "detail": "NRO awarded a hyperspectral contract in May 2026, after a 2023 NRO award. Value not disclosed.",
+    "url": "https://pixxel.space/news/pixxel-awarded-nro-strategic-commercial-enhancements-contract-for-hyperspectral-remote-sensing-capabilities",
+    "source_date": "2026-05-05",
+    "read": true
+   },
+   {
+    "gate": "ownership",
+    "status": "unknown",
+    "detail": "Founder says Indian-owned and controlled, with no percentages. Separate US subsidiary set up October 2026. No regulator finding seen.",
+    "url": "https://inc42.com/buzz/pixxel-is-indian-owned-and-controlled-says-founder-amid-backlash-over-us-foray/",
+    "source_date": "2026-11-02",
+    "read": true
+   }
+  ],
+  "next_event": "First Honeybee satellite launch, expected 2027",
+  "sources": [
+   {
+    "url": "https://thenextweb.com/news/pixxel-100m-series-c-temasek-seraphim",
+    "title": "Google-backed Pixxel raises $100M in India's largest space tech round",
+    "date": "2026-09-07",
+    "read": true
+   },
+   {
+    "url": "https://www.satellitetoday.com/finance/2026/09/08/pixxel-targets-us-growth-new-sensing-tech-with-100m-raise/",
+    "title": "Pixxel targets US growth, new sensing tech with $100M raise",
+    "date": "2026-09-08",
+    "read": true
+   },
+   {
+    "url": "https://pixxel.space/news/pixxel-awarded-nro-strategic-commercial-enhancements-contract-for-hyperspectral-remote-sensing-capabilities",
+    "title": "Pixxel awarded NRO Strategic Commercial Enhancements contract",
+    "date": "2026-05-05",
+    "read": true
+   },
+   {
+    "url": "https://inc42.com/buzz/pixxel-is-indian-owned-and-controlled-says-founder-amid-backlash-over-us-foray/",
+    "title": "Pixxel is Indian-owned and controlled, says founder",
+    "date": "2026-11-02",
+    "read": true
+   },
+   {
+    "url": "https://satnews.com/2026/08/13/private-consortium-allied-orbits-secures-approval-to-build-indias-%E2%82%B91200-crore-commercial-satellite-constellation/",
+    "title": "Allied Orbits agreement for 12-satellite constellation",
+    "date": "2026-08-13",
+    "read": true
+   },
+   {
+    "url": "https://telanganatoday.com/indias-space-sector-has-440-startups-18-receive-in-space-authorisations-govt",
+    "title": "India's space sector has 440 startups, 18 receive IN-SPACe authorisations",
+    "date": "2026-08-13",
+    "read": true
+   }
+  ],
+  "checked_on": "2026-12-22"
+ },
+ {
+  "name": "Agnikul Cosmos",
+  "sector": "space",
+  "product": "Agnibaan small-satellite rocket with 3D-printed engines",
+  "city": "Chennai",
+  "stage": "unknown",
+  "total_funding": "About $61 million (CB Insights figure, search summary only); plus Rs 200 crore government convertible debt, Sept 2026",
+  "lead_investors": [],
+  "buyer": "Small-satellite operators needing dedicated launches",
+  "gates": [
+   {
+    "gate": "permission",
+    "status": "pending",
+    "detail": "Mission-02 needs IN-SPACe re-entry authorisation; safety analysis still to be filed as of July. Orbital launch authorisation not found.",
+    "url": "https://www.techtimes.com/articles/322328/20260730/indias-first-re-entry-rules-arrive-just-agnikul-plans-booster-recovery.htm",
+    "source_date": "2026-07-30",
+    "read": true
+   },
+   {
+    "gate": "proof",
+    "status": "pending",
+    "detail": "Only a suborbital flight, May 2024. No orbital launch achieved as of July 2026; none found since.",
+    "url": "https://www.techtimes.com/articles/322328/20260730/indias-first-re-entry-rules-arrive-just-agnikul-plans-booster-recovery.htm",
+    "source_date": "2026-07-30",
+    "read": true
+   },
+   {
+    "gate": "buyer",
+    "status": "unknown",
+    "detail": "Company claims over a dozen interested customers. No signed launch contract with value found.",
+    "url": "https://www.outlookbusiness.com/markets/space-startup-agnikul-raises-150-crore-to-fund-reusable-rockets",
+    "source_date": "2025-11-22",
+    "read": true
+   },
+   {
+    "gate": "ownership",
+    "status": "unknown",
+    "detail": "Shareholding split not found. Launch-vehicle FDI is automatic up to 49%; above that needs government approval.",
+    "url": "https://www.india-briefing.com/news/india-fdi-space-sector-policy-update-relaxation-norms-32403.html/",
+    "source_date": "2024-05-06",
+    "read": true
+   }
+  ],
+  "next_event": "Next launch expected first half of 2027 (press report, search summary only)",
+  "sources": [
+   {
+    "url": "https://www.techtimes.com/articles/322328/20260730/indias-first-re-entry-rules-arrive-just-agnikul-plans-booster-recovery.htm",
+    "title": "India's first re-entry rules arrive just as Agnikul plans booster recovery",
+    "date": "2026-07-30",
+    "read": true
+   },
+   {
+    "url": "https://www.outlookbusiness.com/markets/space-startup-agnikul-raises-150-crore-to-fund-reusable-rockets",
+    "title": "Agnikul raises Rs 150 crore to fund reusable rockets",
+    "date": "2025-11-22",
+    "read": true
+   },
+   {
+    "url": "https://yourstory.com/2026/11/agnikuls-rocket-ambitions-gather-pace-but-commercial-revenue-is-yet-to-take-off",
+    "title": "Agnikul's rocket ambitions gather pace, but commercial revenue yet to take off",
+    "date": "2026-11",
+    "read": false
+   },
+   {
+    "url": "https://www.cbinsights.com/company/agnikul-cosmos/financials",
+    "title": "Agnikul Cosmos financials",
+    "date": "undated",
+    "read": false
+   },
+   {
+    "url": "https://cxotoday.com/media-coverage/ispa-year-end-note-for-indian-space-sector-2026/",
+    "title": "ISpA year-end note for Indian space sector 2026",
+    "date": "2026-12-16",
+    "read": true
+   },
+   {
+    "url": "https://telanganatoday.com/indias-space-sector-has-440-startups-18-receive-in-space-authorisations-govt",
+    "title": "India's space sector has 440 startups, 18 receive IN-SPACe authorisations",
+    "date": "2026-08-13",
+    "read": true
+   },
+   {
+    "url": "https://www.india-briefing.com/news/india-fdi-space-sector-policy-update-relaxation-norms-32403.html/",
+    "title": "India revises its FDI policy for the space sector",
+    "date": "2024-05-06",
+    "read": true
+   }
+  ],
+  "checked_on": "2026-12-22"
+ },
+ {
+  "name": "Skyroot Aerospace",
+  "sector": "space",
+  "product": "Vikram-1 rocket launching small satellites to low Earth orbit",
+  "city": "Hyderabad",
+  "stage": "unknown",
+  "total_funding": "$160 million (May 2026; another outlet reports $155 million)",
+  "lead_investors": [
+   "Sherpalo Ventures",
+   "GIC"
+  ],
+  "buyer": "Small-satellite operators; company expects most demand from outside India",
+  "gates": [
+   {
+    "gate": "permission",
+    "status": "cleared",
+    "detail": "First flight only: ISRO credits IN-SPACe with launch clearances for July 2026. Second-flight authorisation not found.",
+    "url": "https://www.isro.gov.in/ISRO_EN/First_private_orbital_launch_lifts_from_Sriharikota.html",
+    "source_date": "2026-07-18",
+    "read": true
+   },
+   {
+    "gate": "proof",
+    "status": "cleared",
+    "detail": "Vikram-1 reached orbit on its first flight, placing two satellites. One flight only; repeat reliability unproven.",
+    "url": "https://www.isro.gov.in/ISRO_EN/First_private_orbital_launch_lifts_from_Sriharikota.html",
+    "source_date": "2026-07-18",
+    "read": true
+   },
+   {
+    "gate": "buyer",
+    "status": "unknown",
+    "detail": "Flew payloads from Grahaa, Cosmoserve and Germany's DCubed; payment terms not stated. Company declined to disclose backlog in May.",
+    "url": "https://dailypioneer.com/news/indias-private-space-era-takes-off-with-mission-aagaman",
+    "source_date": "2026-07-19",
+    "read": true
+   },
+   {
+    "gate": "ownership",
+    "status": "unknown",
+    "detail": "Foreign investors include GIC; shareholding split not found. Launch-vehicle FDI is automatic up to 49%, then needs approval.",
+    "url": "https://www.india-briefing.com/news/india-fdi-space-sector-policy-update-relaxation-norms-32403.html/",
+    "source_date": "2024-05-06",
+    "read": true
+   }
+  ],
+  "next_event": "Second Vikram-1 launch, targeted for end-2026 (said Sept 2026); no confirmed date found. Vikram-2 debut targeted 2027",
+  "sources": [
+   {
+    "url": "https://www.isro.gov.in/ISRO_EN/First_private_orbital_launch_lifts_from_Sriharikota.html",
+    "title": "First private orbital launch lifts off from Sriharikota",
+    "date": "2026-07-18",
+    "read": true
+   },
+   {
+    "url": "https://www.wionews.com/world/skyroot-plans-2nd-launch-by-2026-end-future-launches-from-ap-tn-1789149916558",
+    "title": "Skyroot plans 2nd launch by 2026 end",
+    "date": "2026-09-11",
+    "read": true
+   },
+   {
+    "url": "https://techcrunch.com/2026/05/07/indias-first-space-tech-unicorn-emerges-as-skyroot-gears-up-for-orbital-launch/",
+    "title": "India's first space tech unicorn emerges as Skyroot gears up for orbital launch",
+    "date": "2026-05-07",
+    "read": true
+   },
+   {
+    "url": "https://dailypioneer.com/news/indias-private-space-era-takes-off-with-mission-aagaman",
+    "title": "India's private space era takes off with Mission Aagaman",
+    "date": "2026-07-19",
+    "read": true
+   },
+   {
+    "url": "https://www.outlookbusiness.com/corporate/skyroot-aerospace-reaches-unicorn-orbit-as-vikram-1-launch-countdown-begins",
+    "title": "Skyroot reaches unicorn orbit",
+    "date": "2026-05-07",
+    "read": true
+   },
+   {
+    "url": "https://www.india-briefing.com/news/india-fdi-space-sector-policy-update-relaxation-norms-32403.html/",
+    "title": "India revises its FDI policy for the space sector",
+    "date": "2024-05-06",
+    "read": true
+   }
+  ],
+  "checked_on": "2026-12-22"
+ },
+ {
+  "name": "Digantara",
+  "sector": "space",
+  "product": "Space surveillance satellites, sensors and tracking data",
+  "city": "Bengaluru",
+  "stage": "first orders",
+  "total_funding": "$64.5 million (Dec 2025)",
+  "lead_investors": [
+   "Reliance Industries (reported lead; search summary only)"
+  ],
+  "buyer": "Defence and space agencies: US Space Command, Thailand's and Singapore's agencies, Indian government",
+  "gates": [
+   {
+    "gate": "permission",
+    "status": "unknown",
+    "detail": "Named among IN-SPACe-authorised startups, but activity not stated. Authorisation for the planned 15-satellite constellation not found.",
+    "url": "https://telanganatoday.com/indias-space-sector-has-440-startups-18-receive-in-space-authorisations-govt",
+    "source_date": "2026-08-13",
+    "read": true
+   },
+   {
+    "gate": "proof",
+    "status": "unknown",
+    "detail": "SCOT satellite flew on SpaceX in January 2025. Independent performance or qualification results not found.",
+    "url": "https://satnews.com/2025/01/14/digantara-launches-indias-1st-homegrown-space-surveillance-mission-via-spacexs-transporter-12/",
+    "source_date": "2025-01-14",
+    "read": true
+   },
+   {
+    "gate": "buyer",
+    "status": "cleared",
+    "detail": "Contracts worth about $25 million reported, including US Space Command analytics. Indian defence tender wins were still pending formalities.",
+    "url": "https://techcrunch.com/2025/12/16/indias-digantara-raises-50m-for-space-based-missile-defence-tech",
+    "source_date": "2025-12-16",
+    "read": true
+   },
+   {
+    "gate": "ownership",
+    "status": "unknown",
+    "detail": "Shareholding split not found. Satellite FDI is automatic up to 74%; defence tenders may set separate conditions, not checked.",
+    "url": "https://www.india-briefing.com/news/india-fdi-space-sector-policy-update-relaxation-norms-32403.html/",
+    "source_date": "2024-05-06",
+    "read": true
+   }
+  ],
+  "next_event": "Remaining seven of 15 surveillance satellites planned for 2027 (Dec 2025 plan, search summary only); 2026 launches not verified",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2025/12/16/indias-digantara-raises-50m-for-space-based-missile-defence-tech",
+    "title": "India's Digantara raises $50M for space-based missile defense tech",
+    "date": "2025-12-16",
+    "read": true
+   },
+   {
+    "url": "https://satnews.com/2025/01/14/digantara-launches-indias-1st-homegrown-space-surveillance-mission-via-spacexs-transporter-12/",
+    "title": "Digantara launches India's first homegrown space surveillance mission",
+    "date": "2025-01-14",
+    "read": true
+   },
+   {
+    "url": "https://idrw.org/digantara-wins-thailand-contract-to-strengthen-space-situational-awareness-after-theos-2a-loss/",
+    "title": "Digantara wins Thailand contract",
+    "date": "2026-03-13",
+    "read": true
+   },
+   {
+    "url": "https://dailypioneer.com/news/digantara-partners-singapore-defence-arm-on-space-safety",
+    "title": "Digantara partners Singapore defence arm",
+    "date": "2026-02-03",
+    "read": true
+   },
+   {
+    "url": "https://www.deccanherald.com/business/startups/bengaluru-startup-digantara-raises-50-million-gears-up-to-launch-15-space-based-surveillance-satellites-3833127",
+    "title": "Digantara gears up to launch 15 satellites",
+    "date": "2025-12",
+    "read": false
+   },
+   {
+    "url": "https://www.outlookbusiness.com/corporate/spacetech-start-up-digantara-secures-50-mn-in-series-b-to-focus-on-defence-clients",
+    "title": "Digantara secures $50 Mn in Series B",
+    "date": "2025-12",
+    "read": false
+   },
+   {
+    "url": "https://telanganatoday.com/indias-space-sector-has-440-startups-18-receive-in-space-authorisations-govt",
+    "title": "India's space sector has 440 startups, 18 receive IN-SPACe authorisations",
+    "date": "2026-08-13",
+    "read": true
+   },
+   {
+    "url": "https://www.india-briefing.com/news/india-fdi-space-sector-policy-update-relaxation-norms-32403.html/",
+    "title": "India revises its FDI policy for the space sector",
+    "date": "2024-05-06",
+    "read": true
+   }
+  ],
+  "checked_on": "2026-12-22"
+ },
+ {
+  "name": "GalaxEye",
+  "sector": "space",
+  "product": "OptoSAR satellites combining optical and radar imaging",
+  "city": "Bengaluru",
+  "stage": "pilot",
+  "total_funding": "About $27 million (July 2026); plus Rs 63.84 crore government convertible debt",
+  "lead_investors": [],
+  "buyer": "Defence, disaster, agriculture and infrastructure users of satellite imagery",
+  "gates": [
+   {
+    "gate": "permission",
+    "status": "unknown",
+    "detail": "Drishti had IN-SPACe authorisations before its May launch, but that satellite is lost. Authorisation for replacements not found.",
+    "url": "https://thefederal.com/category/news/mission-drishti-galaxeye-satellite-expansion-india-space-startup-bengaluru-241657",
+    "source_date": "2026-05-03",
+    "read": true
+   },
+   {
+    "gate": "proof",
+    "status": "pending",
+    "detail": "Contact with Drishti, its first satellite, lost before commissioning finished. Two more satellites planned within 24 months.",
+    "url": "https://inc42.com/buzz/galaxeye-loses-connection-with-mission-drishti-satellite-eyes-2-more-launches/",
+    "source_date": "2026-07-07",
+    "read": true
+   },
+   {
+    "gate": "buyer",
+    "status": "unknown",
+    "detail": "NSIL is a distribution partner and buyers showed interest. No named customer or order found.",
+    "url": "https://thefederal.com/category/news/mission-drishti-galaxeye-satellite-expansion-india-space-startup-bengaluru-241657",
+    "source_date": "2026-05-03",
+    "read": true
+   },
+   {
+    "gate": "ownership",
+    "status": "unknown",
+    "detail": "Shareholding split not found. Satellite FDI is automatic up to 74%; above that needs government approval.",
+    "url": "https://www.india-briefing.com/news/india-fdi-space-sector-policy-update-relaxation-norms-32403.html/",
+    "source_date": "2024-05-06",
+    "read": true
+   }
+  ],
+  "next_event": "Two OptoSAR satellites planned within 24 months of July 2026 (by about mid-2028)",
+  "sources": [
+   {
+    "url": "https://inc42.com/buzz/galaxeye-loses-connection-with-mission-drishti-satellite-eyes-2-more-launches/",
+    "title": "GalaxEye loses connection with Mission Drishti satellite, eyes 2 more launches",
+    "date": "2026-07-07",
+    "read": true
+   },
+   {
+    "url": "https://thefederal.com/category/news/mission-drishti-galaxeye-satellite-expansion-india-space-startup-bengaluru-241657",
+    "title": "With Mission Drishti success, GalaxEye to expand satellite plan",
+    "date": "2026-05-03",
+    "read": true
+   },
+   {
+    "url": "https://inc42.com/buzz/galaxeye-awards-bellatrix-propulsion-contract-for-30-satellites/",
+    "title": "GalaxEye awards Bellatrix propulsion contract for 30 satellites",
+    "date": "2026-11-24",
+    "read": true
+   },
+   {
+    "url": "https://www.india-briefing.com/news/india-fdi-space-sector-policy-update-relaxation-norms-32403.html/",
+    "title": "India revises its FDI policy for the space sector",
+    "date": "2024-05-06",
+    "read": true
+   }
+  ],
+  "checked_on": "2026-12-22"
+ },
+ {
+  "name": "Bellatrix Aerospace",
+  "sector": "space",
+  "product": "Satellite thrusters (Arka, Rudra) and very-low-orbit satellites",
+  "city": "Bengaluru",
+  "stage": "first orders",
+  "total_funding": "About $40 million (July 2026; another outlet reports about $31 million in March)",
+  "lead_investors": [
+   "Cactus Partners",
+   "Hero Enterprise"
+  ],
+  "buyer": "Satellite makers and constellation operators in India and abroad",
+  "gates": [
+   {
+    "gate": "permission",
+    "status": "unknown",
+    "detail": "Named among IN-SPACe-authorised startups, activity not stated. Export licence position for foreign thruster sales not found.",
+    "url": "https://telanganatoday.com/indias-space-sector-has-440-startups-18-receive-in-space-authorisations-govt",
+    "source_date": "2026-08-13",
+    "read": true
+   },
+   {
+    "gate": "proof",
+    "status": "cleared",
+    "detail": "Thrusters only: Arka and Rudra flew on PSLV-C58, January 2024; company says flight-qualified. Very-low-orbit satellite unproven.",
+    "url": "https://bellatrix.aero/updates/bellatrix-aerospace-secures-20-million-in-pre-series-b",
+    "source_date": "2026-03-28",
+    "read": true
+   },
+   {
+    "gate": "buyer",
+    "status": "cleared",
+    "detail": "GalaxEye contracted Arka systems for 30 satellites, value undisclosed. Company separately claims about Rs 700 crore signed orders.",
+    "url": "https://inc42.com/buzz/galaxeye-awards-bellatrix-propulsion-contract-for-30-satellites/",
+    "source_date": "2026-11-24",
+    "read": true
+   },
+   {
+    "gate": "ownership",
+    "status": "unknown",
+    "detail": "Shareholding split not found. FDI in satellite components is fully automatic; satellites are automatic only up to 74%.",
+    "url": "https://www.india-briefing.com/news/india-fdi-space-sector-policy-update-relaxation-norms-32403.html/",
+    "source_date": "2024-05-06",
+    "read": true
+   }
+  ],
+  "next_event": "Three very-low-orbit satellites planned for later in 2026 (said July 2026); launch not verified, other reports say 2027-28",
+  "sources": [
+   {
+    "url": "https://bellatrix.aero/updates/bellatrix-aerospace-secures-20-million-in-pre-series-b",
+    "title": "Bellatrix Aerospace secures $20 million in pre-Series B",
+    "date": "2026-03-28",
+    "read": true
+   },
+   {
+    "url": "https://www.outlookbusiness.com/start-up/exclusive-bellatrix-aerospace-in-talks-to-raise-50100-mn-series-b",
+    "title": "Bellatrix in talks to raise $50-100 Mn Series B",
+    "date": "2026-07-30",
+    "read": true
+   },
+   {
+    "url": "https://inc42.com/buzz/galaxeye-awards-bellatrix-propulsion-contract-for-30-satellites/",
+    "title": "GalaxEye awards Bellatrix propulsion contract for 30 satellites",
+    "date": "2026-11-24",
+    "read": true
+   },
+   {
+    "url": "https://payloadspace.com/bellatrix-aerospace-tapped-to-build-korean-vleo-demo-sat/",
+    "title": "Bellatrix tapped to build Korean VLEO demo sat",
+    "date": "2026-06-01",
+    "read": true
+   },
+   {
+    "url": "https://telanganatoday.com/indias-space-sector-has-440-startups-18-receive-in-space-authorisations-govt",
+    "title": "India's space sector has 440 startups, 18 receive IN-SPACe authorisations",
+    "date": "2026-08-13",
+    "read": true
+   },
+   {
+    "url": "https://www.india-briefing.com/news/india-fdi-space-sector-policy-update-relaxation-norms-32403.html/",
+    "title": "India revises its FDI policy for the space sector",
+    "date": "2024-05-06",
+    "read": true
+   }
+  ],
+  "checked_on": "2026-12-22"
+ },
+ {
+  "name": "Airbound",
+  "sector": "drones and aviation",
+  "product": "Lightweight tail-sitter delivery drone for medical and commercial parcels",
+  "city": "Bengaluru",
+  "stage": "pilot",
+  "total_funding": "Nearly $50 million (Aug 2026)",
+  "lead_investors": [
+   "Greenoaks"
+  ],
+  "buyer": "Hospitals (Narayana Health); potentially e-commerce, logistics firms and state programmes",
+  "gates": [
+   {
+    "gate": "permission",
+    "status": "pending",
+    "detail": "Beyond-visual-line-of-sight approval named as the main bottleneck. National certification framework promised by end-2026; notification not found.",
+    "url": "https://techcrunch.com/2026/08/24/indias-airbound-bags-37m-to-take-on-trucks-with-rocket-like-drones/",
+    "source_date": "2026-08-24",
+    "read": true
+   },
+   {
+    "gate": "proof",
+    "status": "pending",
+    "detail": "Needed a DGCA type certificate for commercial operations, October 2025; no grant found since. Over 1,000 pilot flights.",
+    "url": "https://inc42.com/?p=535998",
+    "source_date": "2025-10-29",
+    "read": true
+   },
+   {
+    "gate": "buyer",
+    "status": "pending",
+    "detail": "Andhra Pradesh agreement is not a government contract. Narayana payment terms not stated; company described as broadly pre-revenue.",
+    "url": "https://techcrunch.com/2026/08/24/indias-airbound-bags-37m-to-take-on-trucks-with-rocket-like-drones/",
+    "source_date": "2026-08-24",
+    "read": true
+   },
+   {
+    "gate": "ownership",
+    "status": "unknown",
+    "detail": "Latest round led by foreign investor Greenoaks. Shareholding split and any effect on eligibility not found.",
+    "url": "https://techcrunch.com/2026/08/24/indias-airbound-bags-37m-to-take-on-trucks-with-rocket-like-drones/",
+    "source_date": "2026-08-24",
+    "read": true
+   }
+  ],
+  "next_event": "Andhra Pradesh network to start in Guntur, expanding over the year from June 2026; no launch date found",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2026/08/24/indias-airbound-bags-37m-to-take-on-trucks-with-rocket-like-drones/",
+    "title": "India's Airbound bags $37M to take on trucks with rocket-like drones",
+    "date": "2026-08-24",
+    "read": true
+   },
+   {
+    "url": "https://inc42.com/?p=535998",
+    "title": "Can this Bengaluru startup realise the drone delivery dream?",
+    "date": "2025-10-29",
+    "read": true
+   },
+   {
+    "url": "https://dailypioneer.com/business/andhra-govt-signs-mou-with-airbound-to-build-large-scale-drone-delivery-network",
+    "title": "Andhra govt signs MoU with Airbound",
+    "date": "2026-06-26",
+    "read": true
+   },
+   {
+    "url": "https://www.unmannedairspace.info/uncategorized/india-plans-bvlos-drone-certification-framework-by-end-of-2026/",
+    "title": "India plans BVLOS drone certification framework by end of 2026",
+    "date": "2026-08-19",
+    "read": true
+   },
+   {
+    "url": "https://www.ciol.com/news/irbound-drone-delivery-narayana-health-bengaluru-11224563",
+    "title": "Airbound completes 700+ drone deliveries for Narayana Health",
+    "date": "2026-03-18",
+    "read": true
+   }
+  ],
+  "checked_on": "2026-12-22"
+ },
+ {
+  "name": "Kalam Labs",
+  "sector": "drones and aviation",
+  "product": "High-altitude drones and balloon-launched aircraft for surveillance and weather data",
+  "city": "Lucknow",
+  "stage": "pilot",
+  "total_funding": "About $2 million reported; databases show under $1 million",
+  "lead_investors": [
+   "Lightspeed Venture Partners"
+  ],
+  "buyer": "Indian armed forces and weather agencies (would pay; no order found)",
+  "gates": [
+   {
+    "gate": "permission",
+    "status": "unknown",
+    "detail": "No specific licence, airspace clearance or defence manufacturing licence found in public sources.",
+    "url": "",
+    "source_date": "",
+    "read": false
+   },
+   {
+    "gate": "proof",
+    "status": "pending",
+    "detail": "Strike-drone swarm reported in final testing, January 2026. No certification or completed trial result found.",
+    "url": "https://www.indianstartuptimes.com/startup-deep-dive/kalam-labs-deep-dive/",
+    "source_date": "2026-07-09 (updated 2026-10)",
+    "read": true
+   },
+   {
+    "gate": "buyer",
+    "status": "unknown",
+    "detail": "Demonstrated to Indian Army artillery in 2025; no order reported. Claimed deployments are company statements, unverified.",
+    "url": "https://idrw.org/kalam-labs-demonstrates-stratospheric-kamikaze-uav-to-indian-army-at-devlali/",
+    "source_date": "2025-08-01",
+    "read": true
+   },
+   {
+    "gate": "ownership",
+    "status": "unknown",
+    "detail": "Shareholding split and defence-procurement eligibility not found.",
+    "url": "",
+    "source_date": "",
+    "read": false
+   }
+  ],
+  "next_event": "not found",
+  "sources": [
+   {
+    "url": "https://www.indianstartuptimes.com/startup-deep-dive/kalam-labs-deep-dive/",
+    "title": "Startup deep dive: Kalam Labs",
+    "date": "2026-07-09, updated 2026-10",
+    "read": true
+   },
+   {
+    "url": "https://idrw.org/kalam-labs-demonstrates-stratospheric-kamikaze-uav-to-indian-army-at-devlali/",
+    "title": "Kalam Labs demonstrates stratospheric kamikaze UAV to Indian Army at Devlali",
+    "date": "2025-08-01",
+    "read": true
+   },
+   {
+    "url": "https://yourstory.com/2025/11/classroom-to-battlefield-kalam-labs-takes-a-defencetech-pivot-to-the-stratosphere",
+    "title": "Classroom to battlefield: Kalam Labs",
+    "date": "2025-11",
+    "read": false
+   }
+  ],
+  "checked_on": "2026-12-22"
+ },
+ {
+  "name": "ideaForge",
+  "sector": "drones and aviation",
+  "product": "Surveillance and mapping drones for defence, police and enterprise users (listed benchmark)",
+  "city": "Navi Mumbai",
+  "stage": "repeat orders",
+  "total_funding": "Listed company; lifetime venture total not found. Rs 151 crore government support for YETI drone reported Nov 2026",
+  "lead_investors": [],
+  "buyer": "Indian defence forces mainly; also civil and enterprise users",
+  "gates": [
+   {
+    "gate": "permission",
+    "status": "unknown",
+    "detail": "Type certificates are recorded under proof. Export licences and operating approvals for each market not checked.",
+    "url": "",
+    "source_date": "",
+    "read": false
+   },
+   {
+    "gate": "proof",
+    "status": "cleared",
+    "detail": "Company announced DGCA type certification for Q6 V2 GEO (May 2026) and SWITCH (August 2025). US certifications unfinished.",
+    "url": "https://www.aviation-defence-universe.com/ideaforges-q6-v2-geo-receives-dgca-type-certification-for-enterprise-mapping-and-geospatial-operations/",
+    "source_date": "2026-05-22",
+    "read": true
+   },
+   {
+    "gate": "buyer",
+    "status": "cleared",
+    "detail": "Defence made up 72% of July-September 2026 revenue of Rs 91.3 crore. Order book about Rs 202 crore.",
+    "url": "https://inc42.com/buzz/ideaforge-returns-to-profitability-in-q2-reports-net-profit-of-%E2%82%B96-5-cr/",
+    "source_date": "2026-11-02",
+    "read": true
+   },
+   {
+    "gate": "ownership",
+    "status": "unknown",
+    "detail": "Foreign institutions held 7.27%, promoters 25.25%, September 2026. Local-supplier status for defence tenders not verified.",
+    "url": "https://www.arthneeti.com/stocks/ideaforge-tech/shareholding",
+    "source_date": "2026-09",
+    "read": true
+   }
+  ],
+  "next_event": "Oct-Dec 2026 quarter results, normally due by mid-February 2027 (inferred from listing rules; date not found)",
+  "sources": [
+   {
+    "url": "https://inc42.com/buzz/ideaforge-returns-to-profitability-in-q2-reports-net-profit-of-%E2%82%B96-5-cr/",
+    "title": "ideaForge returns to profitability in Q2",
+    "date": "2026-11-02",
+    "read": true
+   },
+   {
+    "url": "https://www.aviation-defence-universe.com/ideaforges-q6-v2-geo-receives-dgca-type-certification-for-enterprise-mapping-and-geospatial-operations/",
+    "title": "Q6 V2 GEO receives DGCA type certification",
+    "date": "2026-05-22",
+    "read": true
+   },
+   {
+    "url": "https://www.suasnews.com/2025/08/ideaforge-switch-uav-receives-dgca-type-certification-bringing-military-grade-capabilities-to-civil-paramilitary-and-enterprise-applications/",
+    "title": "SWITCH UAV receives DGCA type certification",
+    "date": "2025-08",
+    "read": true
+   },
+   {
+    "url": "https://www.sovrenn.com/knowledge/ideaforge-technology-q2-fy27-concall-rs-91-cr-revenue-profitability-return-outlook",
+    "title": "ideaForge Q2 FY27 concall summary",
+    "date": "2026-11",
+    "read": true
+   },
+   {
+    "url": "https://www.arthneeti.com/stocks/ideaforge-tech/shareholding",
+    "title": "ideaForge shareholding pattern",
+    "date": "2026-09",
+    "read": true
+   }
+  ],
+  "checked_on": "2026-12-22"
+ },
+ {
+  "name": "Sarla Aviation",
+  "sector": "drones and aviation",
+  "product": "Shunya electric air taxi for six passengers and a pilot",
+  "city": "Bengaluru",
+  "stage": "pilot",
+  "total_funding": "About $13 million (press reports, search summary only); IndiGo Ventures stake of Rs 10 crore reported separately",
+  "lead_investors": [
+   "Accel"
+  ],
+  "buyer": "Air-taxi operators and airlines (would pay; no order found)",
+  "gates": [
+   {
+    "gate": "permission",
+    "status": "pending",
+    "detail": "DGCA design organisation approval received August 2026. It allows designs to go forward for type certification, still outstanding.",
+    "url": "https://www.outlookbusiness.com/corporate/sarla-aviation-gets-design-organisation-approval-from-dgca",
+    "source_date": "2026-08-10",
+    "read": true
+   },
+   {
+    "gate": "proof",
+    "status": "pending",
+    "detail": "Half-scale demonstrator completed 500-plus tests. Transition to wing-borne flight not yet shown; full aircraft uncertified.",
+    "url": "https://www.saurenergy.com/solar-energy-news/sarla-aviation-completes-flight-tests-of-indias-heaviest-electric-evtol-demonstrator-12125416",
+    "source_date": "2026-07-02",
+    "read": true
+   },
+   {
+    "gate": "buyer",
+    "status": "unknown",
+    "detail": "No order found. IndiGo Ventures bought a small equity stake, which is not a purchase commitment.",
+    "url": "https://india.entrepreneur.com/business-news/indigo-acquires-stake-in-sarla-aviation-for-inr-10-cr",
+    "source_date": "2026-04-18",
+    "read": true
+   },
+   {
+    "gate": "ownership",
+    "status": "unknown",
+    "detail": "Shareholding split and any effect on eligibility not found.",
+    "url": "",
+    "source_date": "",
+    "read": false
+   }
+  ],
+  "next_event": "Next prototype due January 2027, to attempt transition flight",
+  "sources": [
+   {
+    "url": "https://www.outlookbusiness.com/corporate/sarla-aviation-gets-design-organisation-approval-from-dgca",
+    "title": "Sarla Aviation gets design organisation approval from DGCA",
+    "date": "2026-08-10",
+    "read": true
+   },
+   {
+    "url": "https://www.saurenergy.com/solar-energy-news/sarla-aviation-completes-flight-tests-of-indias-heaviest-electric-evtol-demonstrator-12125416",
+    "title": "Sarla completes flight tests of electric eVTOL demonstrator",
+    "date": "2026-07-02",
+    "read": true
+   },
+   {
+    "url": "https://india.entrepreneur.com/business-news/indigo-acquires-stake-in-sarla-aviation-for-inr-10-cr",
+    "title": "IndiGo acquires stake in Sarla Aviation for INR 10 Cr",
+    "date": "2026-04-18",
+    "read": true
+   }
+  ],
+  "checked_on": "2026-12-22"
+ },
+ {
+  "name": "CynLr",
+  "sector": "robotics and energy",
+  "product": "CyRo vision-guided robot that handles unfamiliar parts on factory lines",
+  "city": "Bengaluru",
+  "stage": "pilot",
+  "total_funding": "$15.2 million (Feb 2026); seeking about $75 million",
+  "lead_investors": [
+   "Pavestone Capital",
+   "Athera Venture Partners"
+  ],
+  "buyer": "Carmakers and semiconductor equipment manufacturers",
+  "gates": [
+   {
+    "gate": "permission",
+    "status": "unknown",
+    "detail": "No product-specific licence identified. Machinery safety and export requirements by market not found.",
+    "url": "",
+    "source_date": "",
+    "read": false
+   },
+   {
+    "gate": "proof",
+    "status": "pending",
+    "detail": "Two-year pilot with Audi's prototype lines reported under way in February 2026. No result or safety certification found.",
+    "url": "https://www.newkerala.com/news/a/baby-like-intuitiveness-cynlrs-cyro-robot-debuts-ai-impact-306.htm",
+    "source_date": "2026-02-17",
+    "read": true
+   },
+   {
+    "gate": "buyer",
+    "status": "unknown",
+    "detail": "Company says it signed a major, unnamed semiconductor equipment maker. No order value, volume or named buyer confirmation.",
+    "url": "https://www.newkerala.com/news/a/baby-like-intuitiveness-cynlrs-cyro-robot-debuts-ai-impact-306.htm",
+    "source_date": "2026-02-17",
+    "read": true
+   },
+   {
+    "gate": "ownership",
+    "status": "unknown",
+    "detail": "Shareholding split not found; no ownership restriction identified for this product.",
+    "url": "",
+    "source_date": "",
+    "read": false
+   }
+  ],
+  "next_event": "Target of shipping one robot a day by 2028; nearer dated milestone not found",
+  "sources": [
+   {
+    "url": "https://www.businesstoday.in/tech-today/news/story/cynlr-raises-the-curtain-on-commercial-ready-robotics-platform-516124-2026-02-13",
+    "title": "CynLr raises the curtain on commercial-ready robotics platform",
+    "date": "2026-02-13",
+    "read": true
+   },
+   {
+    "url": "https://www.newkerala.com/news/a/baby-like-intuitiveness-cynlrs-cyro-robot-debuts-ai-impact-306.htm",
+    "title": "CynLr's CyRo robot debuts at AI Impact Summit",
+    "date": "2026-02-17",
+    "read": true
+   },
+   {
+    "url": "https://www.therobotreport.com/cynlr-raises-series-a-funding-to-realize-robot-vision-for-universal-factory/",
+    "title": "CynLr raises Series A funding",
+    "date": "2024-11",
+    "read": false
+   }
+  ],
+  "checked_on": "2026-12-22"
+ },
+ {
+  "name": "Cosine Robots",
+  "sector": "robotics and energy",
+  "product": "Servo actuators (powered joints) for robot arms, quadrupeds and humanoids",
+  "city": "Bengaluru",
+  "stage": "unknown",
+  "total_funding": "Rs 22.36 crore, about $2.5 million, latest round (Nov 2026); lifetime total not found",
+  "lead_investors": [
+   "Avaana Capital"
+  ],
+  "buyer": "Robot manufacturers, in India and abroad",
+  "gates": [
+   {
+    "gate": "permission",
+    "status": "unknown",
+    "detail": "No product-specific licence or export requirement found in public sources.",
+    "url": "",
+    "source_date": "",
+    "read": false
+   },
+   {
+    "gate": "proof",
+    "status": "pending",
+    "detail": "Facility for endurance testing and calibration is still planned. No published test results or certification found.",
+    "url": "https://indianstartupnews.com/funding/two-year-old-deeptech-startup-cosine-robots-raises-rs-2236-crore-to-build-robot-actuators-12838039",
+    "source_date": "2026-11-24",
+    "read": true
+   },
+   {
+    "gate": "buyer",
+    "status": "unknown",
+    "detail": "Founder cited a couple of pre-orders in October 2024. No named customer or current order found.",
+    "url": "https://swarajyamag.com/amp/story/technology%2Fcosine-robots-bengaluru-startup-on-a-mission-to-build-affordable-humanoid-robots-thatll-help-out-in-indian-factories-homes",
+    "source_date": "2024-10-16",
+    "read": true
+   },
+   {
+    "gate": "ownership",
+    "status": "unknown",
+    "detail": "Shareholding split not found; no ownership restriction identified for this product.",
+    "url": "",
+    "source_date": "",
+    "read": false
+   }
+  ],
+  "next_event": "not found (new R&D and production facility planned, undated)",
+  "sources": [
+   {
+    "url": "https://indianstartupnews.com/funding/two-year-old-deeptech-startup-cosine-robots-raises-rs-2236-crore-to-build-robot-actuators-12838039",
+    "title": "Cosine Robots raises Rs 22.36 crore to build robot actuators",
+    "date": "2026-11-24",
+    "read": true
+   },
+   {
+    "url": "https://swarajyamag.com/amp/story/technology%2Fcosine-robots-bengaluru-startup-on-a-mission-to-build-affordable-humanoid-robots-thatll-help-out-in-indian-factories-homes",
+    "title": "Cosine Robots: Bengaluru startup on a mission to build affordable humanoids",
+    "date": "2024-10-16",
+    "read": true
+   }
+  ],
+  "checked_on": "2026-12-22"
+ },
+ {
+  "name": "Exponent Energy",
+  "sector": "robotics and energy",
+  "product": "15-minute charging stations and matching battery packs for commercial electric vehicles",
+  "city": "Bengaluru",
+  "stage": "first orders",
+  "total_funding": "$65.7 million (June 2026)",
+  "lead_investors": [
+   "360 ONE Asset",
+   "TDK Ventures"
+  ],
+  "buyer": "Vehicle makers (Atul Auto), three-wheeler drivers and fleets; bus operators next",
+  "gates": [
+   {
+    "gate": "permission",
+    "status": "unknown",
+    "detail": "Vehicle and retrofit-kit approvals not found, though its vehicles are on the road. Check test-agency certificates.",
+    "url": "",
+    "source_date": "",
+    "read": false
+   },
+   {
+    "gate": "proof",
+    "status": "unknown",
+    "detail": "200 retrofits covered 1.5 million km, company says. Battery safety or retrofit certification not found in public sources.",
+    "url": "https://www.autocarpro.in/news/exponent-energy-completes-200-three-wheeler-retrofits-in-bengaluru-pilot-134820",
+    "source_date": "2026-09-21",
+    "read": true
+   },
+   {
+    "gate": "buyer",
+    "status": "pending",
+    "detail": "Atul Auto and Exponent committed to at least 15,000 vehicles over three years; not described as a firm order.",
+    "url": "https://www.autocarpro.in/news/atul-auto-partners-with-exponent-energy-to-develop-rapid-charging-electric-three-wheelers-132232",
+    "source_date": "2026-04-24",
+    "read": true
+   },
+   {
+    "gate": "ownership",
+    "status": "unknown",
+    "detail": "Foreign investors include TDK Ventures and Hitachi Ventures. Shareholding split and any eligibility effect not found.",
+    "url": "https://www.businesstoday.in/technology/startups/story/exponent-energy-bags-rs-200-crore-funding-as-it-pivots-from-charging-startup-to-energy-company-535902-2026-06-10",
+    "source_date": "2026-06-10",
+    "read": true
+   }
+  ],
+  "next_event": "not found (bus charging platform was planned for 2026; reported going live on highways, Dec 2026)",
+  "sources": [
+   {
+    "url": "https://www.businesstoday.in/technology/startups/story/exponent-energy-bags-rs-200-crore-funding-as-it-pivots-from-charging-startup-to-energy-company-535902-2026-06-10",
+    "title": "Exponent Energy bags Rs 200 crore funding",
+    "date": "2026-06-10",
+    "read": true
+   },
+   {
+    "url": "https://www.autocarpro.in/news/atul-auto-partners-with-exponent-energy-to-develop-rapid-charging-electric-three-wheelers-132232",
+    "title": "Atul Auto partners with Exponent Energy",
+    "date": "2026-04-24",
+    "read": true
+   },
+   {
+    "url": "https://www.autocarpro.in/news/exponent-energy-completes-200-three-wheeler-retrofits-in-bengaluru-pilot-134820",
+    "title": "Exponent completes 200 three-wheeler retrofits",
+    "date": "2026-09-21",
+    "read": true
+   },
+   {
+    "url": "https://www.autocarpro.in/feature/exponent-energy-wants-to-sell-energy-not-batteries-its-filings-show-how-far-it-still-has-to-go-136384",
+    "title": "Exponent Energy wants to sell energy, not batteries (opening of paywalled article only)",
+    "date": "2026-12-05",
+    "read": true
+   },
+   {
+    "url": "https://www.autocarpro.in/news/exponent-energy-unveils-indias-first-1mw-rapid-charging-technology-plans-15mw-system-125494",
+    "title": "Exponent Energy unveils 1MW rapid charging system for buses",
+    "date": "2025-03-19",
+    "read": true
+   }
+  ],
+  "checked_on": "2026-12-22"
+ },
+ {
+  "name": "Pranos Fusion",
+  "sector": "robotics and energy",
+  "product": "PRAGYA test fusion machine, superconducting magnets and fusion control software",
+  "city": "Bengaluru",
+  "stage": "pilot",
+  "total_funding": "$6.8 million round (March 2026) plus Rs 3.5 crore (May 2025) and Rs 20 lakh grant",
+  "lead_investors": [
+   "pi Ventures",
+   "Ankur Capital"
+  ],
+  "buyer": "Fusion companies and laboratories for software and magnets; power buyers much later",
+  "gates": [
+   {
+    "gate": "permission",
+    "status": "pending",
+    "detail": "Private nuclear licensing rules were draft in August; final version not found. Whether PRAGYA itself needs a licence is unverified.",
+    "url": "https://visionias.in/current-affairs/news-today/2026-08-18/science-and-technology/draft-shanti-rules-2026-released-by-the-government",
+    "source_date": "2026-08-18",
+    "read": true
+   },
+   {
+    "gate": "proof",
+    "status": "pending",
+    "detail": "PRAGYA produced plasma, reported September 2026. This is not fusion power or net energy; magnets remain in development.",
+    "url": "https://www.cxodigitalpulse.com/bengaluru-based-pranos-fusion-produces-plasma-in-pragya-tokamak-marks-key-step-for-indias-private-fusion-sector/",
+    "source_date": "2026-09-03",
+    "read": true
+   },
+   {
+    "gate": "buyer",
+    "status": "pending",
+    "detail": "Not operating commercially in March 2026; European collaborations were unpaid. Software pilot rollout planned for 2027.",
+    "url": "https://inc42.com/buzz/nuclear-fusion-startup-pranos-fusion-nets-6-8-mn-to-fast-track-rd-commercialisation/",
+    "source_date": "2026-03-24",
+    "read": true
+   },
+   {
+    "gate": "ownership",
+    "status": "unknown",
+    "detail": "Shareholding split not found. Foreign-ownership limits under the final nuclear rules not established.",
+    "url": "",
+    "source_date": "",
+    "read": false
+   }
+  ],
+  "next_event": "Superconducting magnet development and software pilot rollout, both planned for 2027",
+  "sources": [
+   {
+    "url": "https://www.cxodigitalpulse.com/bengaluru-based-pranos-fusion-produces-plasma-in-pragya-tokamak-marks-key-step-for-indias-private-fusion-sector/",
+    "title": "Pranos Fusion produces plasma in PRAGYA tokamak",
+    "date": "2026-09-03",
+    "read": true
+   },
+   {
+    "url": "https://inc42.com/buzz/nuclear-fusion-startup-pranos-fusion-nets-6-8-mn-to-fast-track-rd-commercialisation/",
+    "title": "Pranos nets $6.8 Mn to build tokamak, superconducting magnets",
+    "date": "2026-03-24",
+    "read": true
+   },
+   {
+    "url": "https://idrw.org/indias-first-private-sector-developed-tokamak-reactor-fired-up/",
+    "title": "India's first private sector developed tokamak reactor fired up",
+    "date": "2026-09-04",
+    "read": true
+   },
+   {
+    "url": "https://visionias.in/current-affairs/news-today/2026-08-18/science-and-technology/draft-shanti-rules-2026-released-by-the-government",
+    "title": "Draft SHANTI Rules, 2026 released by the Government",
+    "date": "2026-08-18",
+    "read": true
+   }
+  ],
+  "checked_on": "2026-12-22"
+ }
+]
