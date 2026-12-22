@@ -154,7 +154,7 @@ CALCULATOR = """<section><h2>What would a funding round close?</h2>
 <div class="inputs"><label>Foreign-owned today <input id="foreign" type="number" min="0" max="100" value="40">%</label>
 <label>Company sold in this round <input id="sold" type="number" min="0" max="100" value="20">%</label>
 <label>Of the new money, foreign <input id="fresh" type="number" min="0" max="100" value="100">%</label></div>
-<p id="result" aria-live="polite"></p><div class="wrap"><table><thead><tr><th>Market</th><th>Today</th><th>After the round</th><th>Source and how sure</th></tr></thead><tbody id="rules"></tbody></table></div>
+<p id="result" aria-live="polite"></p><div class="wrap"><table class="calc"><thead><tr><th>Market</th><th>Today</th><th>After the round</th><th>Source and how sure</th></tr></thead><tbody id="rules"></tbody></table></div>
 <p><small>"Approval" means the government must agree first. A company below a limit can still fail on who controls it, and indirect foreign holdings count. A first check, not legal advice.</small></p></section>
 <script type="application/json" id="data">__RULES__</script><script>
 const rules = JSON.parse(document.getElementById("data").textContent), $ = id => document.getElementById(id);
@@ -205,6 +205,10 @@ thead th{{background:#e8f0f3}} tbody th{{width:23%}} th span{{display:block;font
 .cleared{{background:#d8efe0}} .pending{{background:#fdebc8}} .unknown{{background:#eee;color:#555}} td a{{color:inherit}} .ask{{font-size:.9em;width:27%}}
 h2{{color:#0b4f6c;margin:2rem 0 .6rem}} .inputs{{display:flex;flex-wrap:wrap;gap:.6rem 1.6rem}} input{{font:inherit;width:4.5rem;padding:.2rem .4rem}}
 #result{{font-size:1.15em;font-weight:600}} .open{{background:#d8efe0}} .approval{{background:#fdebc8}} .closed{{background:#f6d0cc}} .changed td:first-child{{font-weight:600;border-left:4px solid #b3372b}}
+.calc{{min-width:0}} @media (max-width:640px){{body{{margin:1rem auto}} .calc,.calc tbody{{display:block}} .calc thead{{display:none}}
+.calc tr{{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid #d5dde1;padding:.5rem 0}} .calc td{{border:0;padding:.25rem .5rem}}
+.calc td:nth-child(1),.calc td:nth-child(4){{grid-column:1/-1}} .calc td:nth-child(4){{font-size:.8em}}
+.calc td:nth-child(2)::before{{content:"Today: "}} .calc td:nth-child(3)::before{{content:"After: "}}}}
 </style></head><body><h1>Which Indian deep tech companies can sell, and to whom?</h1>
 <p>Four gates stand between a working product and revenue: <b>permission</b> to make, fly or export it; <b>proof</b> that it passes the test; a <b>buyer</b> with a route to order it; and <b>ownership</b> that the rules accept. Public sources only. "Unknown" means not found, not failed.</p>
 {calculator}<h2>{len(companies)} companies against the four gates</h2>
